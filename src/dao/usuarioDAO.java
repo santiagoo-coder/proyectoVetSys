@@ -29,7 +29,7 @@ public class usuarioDAO {
 
                 String userUser = usuarioJson.get("user").getAsString();
                 String userPassword = usuarioJson.get("password").getAsString();
-
+                
                 if (userUser.equals(user) && userPassword.equals(password)) {
                     Rol rol = Rol.valueOf(usuarioJson.get("rol").getAsString());
                     return new Usuario(userUser, userPassword, rol, null);
